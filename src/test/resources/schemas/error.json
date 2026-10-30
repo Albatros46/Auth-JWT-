@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "Error answer: same shape everywhere, no stack trace",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["timestamp", "status", "error", "message", "path"],
+  "properties": {
+    "timestamp": { "type": "string" },
+    "status": { "type": "integer" },
+    "error": { "type": "string" },
+    "message": { "type": "string" },
+    "path": { "type": "string" },
+    "errors": { "type": "array", "items": { "type": "string" } }
+  }
+}
