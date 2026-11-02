@@ -93,6 +93,3 @@ src/test/java/com/servet/authtests/
 src/test/resources/schemas/   auth-response.json · error.json
 .github/workflows/            builds + starts the API, runs the tests
 ```
-
-## What I learned
-- _TODO: 2–3 sentences in your own words_
